@@ -233,31 +233,3 @@ footer>span{font-size:8px}
   height: 20px;
   flex-shrink: 0;
 }
-
-/* Keep the help control small enough to leave page content readable. */
-.moolaris-chat-widget .moolaris-chat-speech,
-.moolaris-chat-widget .moolaris-chat-standing-bot,
-.moolaris-chat-launcher-copy small { display: none; }
-.moolaris-chat-widget .moolaris-chat-launcher,
-.moolaris-chat-widget .moolaris-chat-launcher-cta { width: auto; }
-.moolaris-chat-widget.contact-inline-helper {
-  position: relative;
-  inset: auto;
-  justify-self: end;
-  width: fit-content;
-  margin: 1rem 0 0 auto;
-}
-.contact-inline-helper .moolaris-chat-panel { max-width: calc(100vw - 32px); }
-@media (max-width: 540px) {
-  .moolaris-chat-widget .moolaris-chat-launcher,
-  .moolaris-chat-widget.is-compact .moolaris-chat-launcher,
-  .moolaris-chat-widget .moolaris-chat-launcher-cta,
-  .moolaris-chat-widget.is-compact .moolaris-chat-launcher-cta {
-    width: 48px;
-    height: 48px;
-    min-height: 48px;
-    padding: 0;
-    justify-content: center;
-  }
-  .moolaris-chat-launcher-copy, .moolaris-chat-launcher-mark { display: none; }
-}
