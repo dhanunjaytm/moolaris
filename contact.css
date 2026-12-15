@@ -111,3 +111,20 @@
         font-size: 17px;
     }
 }
+/* Give the animated guide its own space below the enquiry form. */
+#contact-guide {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: flex-end;
+    min-width: 0;
+}
+#contact-guide .moolaris-chat-widget {
+    position: relative;
+    inset: auto;
+    max-width: 100%;
+}
+#contact-guide .moolaris-chat-panel {
+    position: static;
+    margin-top: 12px;
+    max-width: 100%;
+}

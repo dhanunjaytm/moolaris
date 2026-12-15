@@ -64,7 +64,7 @@ document.querySelectorAll('.project-enquiry-form').forEach(form => {
           ];
       const message = body.join('\n');
       if (button.dataset.channel === 'email') {
-        window.location.href = `mailto:info@moolaris.com.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(message)}`;
+        window.location.href = `${document.getElementById('projects-email').href}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(message)}`;
         status.textContent = 'Your email app should open with this enquiry addressed to Moolaris. Review it and press Send there.';
       } else {
         const opened = window.open(`https://wa.me/918524803018?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
