@@ -225,6 +225,11 @@ if (contactForm) {
 
   const launcher = document.querySelector('.moolaris-chat-launcher');
   const chatWidget = launcher.closest('.moolaris-chat-widget');
+  const enquiryForm = document.querySelector('#contact-preparation-form');
+  if (enquiryForm) {
+    enquiryForm.after(chatWidget);
+    chatWidget.classList.add('contact-inline-helper');
+  }
   const launcherSpeech = document.querySelector('#moolaris-chat-speech');
   const panel = document.querySelector('#moolaris-chat-panel');
   const log = document.querySelector('#moolaris-chat-log');
