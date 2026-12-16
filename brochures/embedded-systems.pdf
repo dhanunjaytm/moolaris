@@ -1,0 +1,64 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [5 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 2436 >>
+stream
+0.12 0.22 0.18 rg
+BT /F2 14 Tf 1 0 0 1 48 790 Tm (MOOLARIS TECHNOLOGIES) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 770 Tm (ONLINE TRAINING  /  COURSE BROCHURE) Tj ET
+BT /F2 19 Tf 1 0 0 1 48 726 Tm (Embedded Systems) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 690 Tm (Build a strong foundation in C programming, Embedded C, microcontrollers,) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 674 Tm (peripheral programming, sensor interfacing and serial communication.) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 651 Tm (2 MONTHS ARDUINO UNO / PIC) Tj ET
+BT /F2 13 Tf 1 0 0 1 48 628 Tm (Module 1 - C Programming and Embedded C) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 608 Tm (C fundamentals, variables, data types, operators, control statements, loops,) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 592 Tm (functions, arrays, strings, pointers, structures and unions.) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 569 Tm (Introduction to Embedded C and embedded programming concepts.) Tj ET
+BT /F2 13 Tf 1 0 0 1 48 546 Tm (Module 2 - Microcontroller Fundamentals) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 526 Tm (Microcontroller architecture, Arduino UNO, PIC microcontroller, GPIO) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 510 Tm (configuration, digital input/output, LEDs and push buttons.) Tj ET
+BT /F2 13 Tf 1 0 0 1 48 487 Tm (Module 3 - Timers and Counters) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 467 Tm (Timer configuration, timer modes, counter operations and delay generation.) Tj ET
+BT /F2 13 Tf 1 0 0 1 48 444 Tm (Module 4 - PWM and ADC) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 424 Tm (PWM generation, duty-cycle control, motor speed control, ADC configuration and) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 408 Tm (analog signal conversion.) Tj ET
+BT /F2 13 Tf 1 0 0 1 48 385 Tm (Module 5 - Serial Communication) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 365 Tm (UART, I2C and SPI fundamentals, master/slave concepts and device-to-device) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 349 Tm (communication.) Tj ET
+BT /F2 13 Tf 1 0 0 1 48 326 Tm (Module 6 - Sensor Interfacing) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 306 Tm (Digital and analog sensors, sensor connections, data acquisition and) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 290 Tm (processing using Arduino UNO and PIC.) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 267 Tm (Learning outcome: Write basic embedded programmes, configure peripherals,) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 251 Tm (interface sensors and communicate with external devices.) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 38 Tm (info@moolaris.com   |   WhatsApp +91 8524803018) Tj ET
+BT /F1 10 Tf 1 0 0 1 536 38 Tm (1) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2883
+%%EOF

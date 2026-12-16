@@ -1,0 +1,64 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [5 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 2408 >>
+stream
+0.12 0.22 0.18 rg
+BT /F2 14 Tf 1 0 0 1 48 790 Tm (MOOLARIS TECHNOLOGIES) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 770 Tm (ONLINE TRAINING  /  COURSE BROCHURE) Tj ET
+BT /F2 19 Tf 1 0 0 1 48 726 Tm (Advanced Embedded Systems) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 690 Tm (Develop firmware across multiple microcontroller platforms and explore ARM) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 674 Tm (architecture, communication protocols and real-time operating system concepts.) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 651 Tm (3 MONTHS ARDUINO / STM32 / LPC2148) Tj ET
+BT /F2 13 Tf 1 0 0 1 48 628 Tm (Module 1 - Advanced C and Embedded C) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 608 Tm (Advanced C, pointers, memory concepts, structures, unions, bitwise operations,) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 592 Tm (register-level programming and firmware practices.) Tj ET
+BT /F2 13 Tf 1 0 0 1 48 569 Tm (Module 2 - Arduino UNO) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 549 Tm (Basic- led, PB, LCD, DC Motor & Sensor, PWM, ADC, UART, I2C, SPI and sensor) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 533 Tm (interfacing.) Tj ET
+BT /F2 13 Tf 1 0 0 1 48 510 Tm (Module 3 - STM32) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 490 Tm (ARM Cortex-M introduction, STM32 architecture, STM32CubeIDE, GPIO, timers,) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 474 Tm (PWM, ADC, UART, I2C, SPI and sensor interfacing.) Tj ET
+BT /F2 13 Tf 1 0 0 1 48 451 Tm (Module 4 - ARM LPC2148) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 431 Tm (ARM7 architecture, LPC2148, GPIO, register-level programming, timers, PWM,) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 415 Tm (ADC, UART, I2C, SPI and sensors.) Tj ET
+BT /F2 13 Tf 1 0 0 1 48 392 Tm (Module 5 - Communication Protocols) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 372 Tm (UART, I2C, SPI and CAN fundamentals; CAN architecture and message) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 356 Tm (transmission/reception.) Tj ET
+BT /F2 13 Tf 1 0 0 1 48 333 Tm (Module 6 - FreeRTOS) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 313 Tm (RTOS concepts, tasks, task states, scheduling, priorities, queues, semaphores,) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 297 Tm (mutex, software timers, ISR integration and synchronization.) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 274 Tm (Learning outcome: Develop firmware across Arduino, STM32 and LPC2148, use) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 258 Tm (common serial protocols and understand multitasking with FreeRTOS.) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 38 Tm (info@moolaris.com   |   WhatsApp +91 8524803018) Tj ET
+BT /F1 10 Tf 1 0 0 1 536 38 Tm (1) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2855
+%%EOF
