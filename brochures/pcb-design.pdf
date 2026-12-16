@@ -1,0 +1,59 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [5 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 2037 >>
+stream
+0.12 0.22 0.18 rg
+BT /F2 14 Tf 1 0 0 1 48 790 Tm (MOOLARIS TECHNOLOGIES) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 770 Tm (ONLINE TRAINING  /  COURSE BROCHURE) Tj ET
+BT /F2 19 Tf 1 0 0 1 48 726 Tm (PCB Design & Development) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 690 Tm (Move from electronic fundamentals to circuit simulation, schematic capture,) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 674 Tm (PCB layout and manufacturing-file generation.) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 651 Tm (1 MONTH PROTEUS / KICAD) Tj ET
+BT /F2 13 Tf 1 0 0 1 48 628 Tm (Module 1 - Basic Electronics) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 608 Tm (Voltage, current, resistance, Ohm's law, resistors, capacitors, inductors,) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 592 Tm (diodes, transistors, basic circuits and power supply fundamentals.) Tj ET
+BT /F2 13 Tf 1 0 0 1 48 569 Tm (Module 2 - Digital Electronics) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 549 Tm (Number systems, binary logic, logic gates, Boolean algebra, combinational and) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 533 Tm (sequential logic, flip-flops and applications.) Tj ET
+BT /F2 13 Tf 1 0 0 1 48 510 Tm (Module 3 - Circuit Design using Proteus) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 490 Tm (Proteus interface, component selection, libraries, schematic development,) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 474 Tm (wiring, simulation setup and troubleshooting.) Tj ET
+BT /F2 13 Tf 1 0 0 1 48 451 Tm (Module 4 - PCB Design using KiCad) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 431 Tm (Project creation, schematic editor, symbols, libraries, ERC, footprint) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 415 Tm (assignment, PCB editor, placement, routing, DRC, copper zones, silkscreen,) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 399 Tm (Gerber and drill files, manufacturing fundamentals.) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 376 Tm (Learning outcome: Create and simulate electronic schematics, design PCB) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 360 Tm (layouts and generate files used in PCB manufacturing.) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 38 Tm (info@moolaris.com   |   WhatsApp +91 8524803018) Tj ET
+BT /F1 10 Tf 1 0 0 1 536 38 Tm (1) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2484
+%%EOF
