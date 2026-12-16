@@ -1,0 +1,64 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [5 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 2379 >>
+stream
+0.12 0.22 0.18 rg
+BT /F2 14 Tf 1 0 0 1 48 790 Tm (MOOLARIS TECHNOLOGIES) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 770 Tm (ONLINE TRAINING  /  COURSE BROCHURE) Tj ET
+BT /F2 19 Tf 1 0 0 1 48 726 Tm (IoT Development using ESP32) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 690 Tm (Learn ESP32 firmware development with ESP-IDF, peripheral interfacing,) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 674 Tm (FreeRTOS, web technologies, MQTT and cloud connectivity.) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 651 Tm (2 MONTHS ESP32 & cloud platform) Tj ET
+BT /F2 13 Tf 1 0 0 1 48 628 Tm (Module 1 - ESP32 Fundamentals) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 608 Tm (ESP32 architecture, ESP-IDF installation, development environment, project) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 592 Tm (creation, compilation, flashing and debugging.) Tj ET
+BT /F2 13 Tf 1 0 0 1 48 569 Tm (Module 2 - Hardware Interfacing) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 549 Tm (LED, push button, DC motor, LCD, GPIO and digital input/output.) Tj ET
+BT /F2 13 Tf 1 0 0 1 48 526 Tm (Module 3 - Peripheral Programming) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 506 Tm (Timers, counters, PWM, ADC, analog and digital sensor interfacing.) Tj ET
+BT /F2 13 Tf 1 0 0 1 48 483 Tm (Module 4 - Serial Communication) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 463 Tm (UART, SPI, I2C and device/module interfacing.) Tj ET
+BT /F2 13 Tf 1 0 0 1 48 440 Tm (Module 5 - RTOS with ESP32) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 420 Tm (FreeRTOS, task creation, scheduling, priorities, queues, semaphores, mutex and) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 404 Tm (synchronization.) Tj ET
+BT /F2 13 Tf 1 0 0 1 48 381 Tm (Module 6 - Web Technologies and Connectivity) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 361 Tm (HTML fundamentals, simple web pages, ESP32 web server concepts, HTTP and MQTT) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 345 Tm (publish/subscribe.) Tj ET
+BT /F2 13 Tf 1 0 0 1 48 322 Tm (Module 7 - Cloud Integration) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 302 Tm (Firebase, Blynk IoT, ThingSpeak, AWS IoT fundamentals, cloud monitoring, data) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 286 Tm (logging and remote monitoring/control.) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 263 Tm (Learning outcome: Build ESP32-based connected applications with sensor data,) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 247 Tm (wireless communication, web interfaces and cloud platforms.) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 38 Tm (info@moolaris.com   |   WhatsApp +91 8524803018) Tj ET
+BT /F1 10 Tf 1 0 0 1 536 38 Tm (1) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2826
+%%EOF
