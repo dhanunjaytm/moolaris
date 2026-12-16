@@ -1,0 +1,142 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 3 /Kids [5 0 R 7 0 R 9 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3244 >>
+stream
+0.12 0.22 0.18 rg
+BT /F2 14 Tf 1 0 0 1 48 790 Tm (MOOLARIS TECHNOLOGIES) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 770 Tm (ONLINE TRAINING  /  COURSE BROCHURE) Tj ET
+BT /F2 19 Tf 1 0 0 1 48 726 Tm (AIoT - Artificial Intelligence of Things) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 690 Tm (Explore Edge AI, TinyML, machine learning, computer vision and intelligent IoT) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 674 Tm (applications using ESP32 and ESP32-CAM.) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 651 Tm (2 MONTHS ESP32 / ESP32-CAM / ARDUINO IDE) Tj ET
+BT /F2 13 Tf 1 0 0 1 48 628 Tm (Module 1 - Introduction to AI and AIoT) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 608 Tm (AI evolution and applications, AI in embedded systems and IoT, AIoT) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 592 Tm (architecture, Industry 4.0, edge computing, cloud AI vs Edge AI and real-time) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 576 Tm (AI systems.) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 553 Tm (Practical: AI demonstration, ESP32 environment, Python, Arduino IDE and Edge) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 537 Tm (Impulse setup.) Tj ET
+BT /F2 13 Tf 1 0 0 1 48 514 Tm (Module 2 - Machine Learning Fundamentals) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 494 Tm (AI vs ML vs Deep Learning; supervised, unsupervised and reinforcement) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 478 Tm (learning; classification, regression, feature engineering, datasets, labels,) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 462 Tm (training/testing/validation, accuracy, precision, recall and confusion matrix.) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 439 Tm (Practical: ML workflow, dataset examples, classification and regression) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 423 Tm (demonstrations.) Tj ET
+BT /F2 13 Tf 1 0 0 1 48 400 Tm (Module 3 - Python Basics for AI) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 380 Tm (Python, VS Code, libraries, variables, data types, operators, conditions,) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 364 Tm (loops, functions, lists, tuples, dictionaries, file handling and CSV) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 348 Tm (processing.) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 325 Tm (Practical: Read CSV datasets, process sensor data and visualize datasets.) Tj ET
+BT /F2 13 Tf 1 0 0 1 48 302 Tm (Module 4 - Data Collection and Dataset Preparation) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 282 Tm (Sensor data collection, dataset creation, cleaning, labelling, visualization,) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 266 Tm (feature selection and preprocessing.) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 243 Tm (Practical datasets: temperature, humidity, smoke, motion, light and vibration.) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 227 Tm (Mini project: Sensor Data Logger.) Tj ET
+BT /F2 13 Tf 1 0 0 1 48 204 Tm (Module 5 - TinyML Fundamentals) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 184 Tm (TinyML architecture, workflow, applications, advantages, limitations and) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 168 Tm (embedded use cases. Practical: TinyML demonstration and ESP32 example.) Tj ET
+BT /F2 13 Tf 1 0 0 1 48 145 Tm (Module 6 - Edge Impulse) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 125 Tm (Project creation, data acquisition, feature generation, impulse design, model) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 109 Tm (training/testing, accuracy analysis and optimization.) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 38 Tm (info@moolaris.com   |   WhatsApp +91 8524803018) Tj ET
+BT /F1 10 Tf 1 0 0 1 536 38 Tm (1) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 3409 >>
+stream
+0.12 0.22 0.18 rg
+BT /F2 14 Tf 1 0 0 1 48 790 Tm (MOOLARIS TECHNOLOGIES) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 770 Tm (ONLINE TRAINING  /  COURSE BROCHURE) Tj ET
+BT /F2 19 Tf 1 0 0 1 48 726 Tm (AIoT - Artificial Intelligence of Things) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 690 Tm (Practical: Dataset upload, feature extraction, model training/testing and) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 674 Tm (ESP32 deployment. Mini project: AI Smoke Detection.) Tj ET
+BT /F2 13 Tf 1 0 0 1 48 651 Tm (Module 7 - TensorFlow Lite for Microcontrollers) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 631 Tm (TensorFlow Lite Micro, model conversion, quantization, optimization, memory) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 615 Tm (management and inference.) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 592 Tm (Practical: Export a model, deploy it and run ESP32 predictions.) Tj ET
+BT /F2 13 Tf 1 0 0 1 48 569 Tm (Module 8 - Edge AI using ESP32) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 549 Tm (Edge computing, Cloud AI vs Edge AI, inference, real-time AI, industrial Edge) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 533 Tm (AI and AI decision-making.) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 510 Tm (Practical: Model deployment and prediction display through OLED, LCD or Serial) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 494 Tm (Monitor.) Tj ET
+BT /F2 13 Tf 1 0 0 1 48 471 Tm (Module 9 - AI Sensor Applications) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 451 Tm (AI Fire Detection \(ESP32 + MQ2\), Smart Temperature Monitoring \(ESP32 + DHT22\),) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 435 Tm (Human Motion Detection \(ESP32 + PIR\), Vibration Analysis \(ESP32 + SW420 +) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 419 Tm (MPU6050\) and Sound Detection \(ESP32 + sound sensor\).) Tj ET
+BT /F2 13 Tf 1 0 0 1 48 396 Tm (Module 10 - Computer Vision using ESP32-CAM) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 376 Tm (Computer vision, image processing, image classification, object detection,) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 360 Tm (face/person detection and QR code detection.) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 337 Tm (Practical: ESP32-CAM setup, image capture, detection demonstrations and cloud) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 321 Tm (upload. Mini project: AI Smart Security Camera.) Tj ET
+BT /F2 13 Tf 1 0 0 1 48 298 Tm (Module 11 - AIoT Cloud Integration) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 278 Tm (AI + IoT architecture, MQTT, Firebase, AWS IoT, dashboard design, data) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 262 Tm (logging, alerts, notifications and edge analytics.) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 239 Tm (Practical: MQTT AI alerts, Firebase/AWS dashboards, Telegram/email) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 223 Tm (notifications and mobile dashboard. Mini project: Smart Factory Monitoring.) Tj ET
+BT /F2 13 Tf 1 0 0 1 48 200 Tm (Module 12 - Industry-Oriented Projects) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 180 Tm (AI Predictive Maintenance, AI Fire Detection and Safety Monitoring, AI Smart) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 164 Tm (Agriculture, AI Smart Security Camera, AI Smart Home Automation and Industrial) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 148 Tm (Machine Health Monitoring.) Tj ET
+BT /F2 13 Tf 1 0 0 1 48 125 Tm (Software and hardware exposure) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 105 Tm (Software: Embedded C, Python basics, Arduino IDE, Edge Impulse, TensorFlow) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 89 Tm (Lite Micro, introduction to ESP-NN, Firebase, AWS IoT, MQTT and HTTP.) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 38 Tm (info@moolaris.com   |   WhatsApp +91 8524803018) Tj ET
+BT /F1 10 Tf 1 0 0 1 536 38 Tm (2) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 1002 >>
+stream
+0.12 0.22 0.18 rg
+BT /F2 14 Tf 1 0 0 1 48 790 Tm (MOOLARIS TECHNOLOGIES) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 770 Tm (ONLINE TRAINING  /  COURSE BROCHURE) Tj ET
+BT /F2 19 Tf 1 0 0 1 48 726 Tm (AIoT - Artificial Intelligence of Things) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 690 Tm (Hardware: ESP32 DevKit, ESP32-CAM, DHT22, MQ2, PIR, MPU6050, SW420, soil) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 674 Tm (moisture and sound sensors, relay, OLED, buzzer, LEDs and push buttons.) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 651 Tm (Learning outcome: Understand the AIoT workflow, prepare sensor datasets, train) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 635 Tm (and deploy lightweight models, explore computer vision and connect intelligent) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 619 Tm (devices to cloud services. Specific model/hardware compatibility is validated) Tj ET
+BT /F1 11 Tf 1 0 0 1 48 603 Tm (during practical planning.) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 38 Tm (info@moolaris.com   |   WhatsApp +91 8524803018) Tj ET
+BT /F1 10 Tf 1 0 0 1 536 38 Tm (3) Tj ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000000272 00000 n 
+0000000408 00000 n 
+0000003703 00000 n 
+0000003839 00000 n 
+0000007299 00000 n 
+0000007436 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+8490
+%%EOF
