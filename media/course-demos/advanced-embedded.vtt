@@ -1,0 +1,9 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:05.390
+The LED is blinking, but the
+STM32 missed that quick tap.
+
+00:00:08.350 --> 00:00:14.260
+Remove the blocking delay. Now the firmware
+can check the button while the LED blinks.
