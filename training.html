@@ -10,6 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="training.css">
+  <link rel="stylesheet" href="course-intake.css">
   <title>Technical Training | Moolaris Technologies</title>
   <style>
     .catalogue{background:#F5F3ED;padding:68px 6%}.catalogue-intro{max-width:760px;margin:0 0 28px}.catalogue-intro p,.course-card p,.course-card li{color:#68736D;line-height:1.75}.course-list{display:grid;grid-template-columns:1fr 1fr;gap:16px}.course-card{background:#fff;border:1px solid #DCE3DC;padding:24px;display:flex;flex-direction:column}.course-card:nth-child(2n){background:#E7EBE3}.course-meta{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 16px}.course-meta span{font:10px var(--mono);letter-spacing:.3px;color:#53634c;background:#E7EBE3;padding:7px 9px}.course-card h3{font-size:24px;margin:12px 0 8px;color:#293630}.course-card h4{font-size:14px;margin:18px 0 7px;color:#293630}.course-card ul{padding-left:19px;margin:7px 0}.course-card li{font-size:13px;margin:3px 0}.course-card details{margin-top:14px;border-top:1px solid #DCE3DC;padding-top:13px}.course-card summary{cursor:pointer;font-weight:700;color:#293630;font-size:13px;list-style:none;display:flex;justify-content:space-between;gap:12px}.course-card summary::-webkit-details-marker{display:none}.course-card summary:after{content:'＋';color:#728957}.course-card details[open] summary:after{content:'−'}.course-outcome{margin-top:15px;padding:12px 14px;border-left:2px solid #C6D3A8;background:#F5F3ED;font-size:12px;line-height:1.7;color:#53634c}.custom-training{background:#293630;color:#fff;padding:68px 6%}.custom-training .training-section-heading>p,.custom-training .audience-card p{color:#DCE3DC}.custom-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}.custom-grid article{padding:23px;background:#34423A;border:1px solid #536057}.custom-grid h3{margin:12px 0;font-size:19px}.custom-grid p{font-size:13px;line-height:1.75;color:#DCE3DC}.custom-note{margin-top:20px;padding:17px 20px;border-left:3px solid #C6D3A8;background:#34423A;color:#E7EBE3;font-size:13px;line-height:1.8}.format-pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.format-pills span{border:1px solid #68736D;padding:8px 11px;font-size:11px;color:#E7EBE3}.catalogue-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}.catalogue-cta a{display:inline-block;padding:12px 16px;background:#293630;color:white;font-size:12px;font-weight:700}.catalogue-cta a.secondary{background:transparent;color:#293630;border:1px solid #AAB6A4}
@@ -84,6 +85,10 @@
           <span class="track-index">01 / EMBEDDED FUNDAMENTALS</span><h3>Embedded Systems</h3><p>Build a strong foundation in C programming, Embedded C, microcontrollers, peripheral programming, sensor interfacing and serial communication.</p>
           <div class="course-meta"><span>2 MONTHS</span><span>ARDUINO UNO · PIC</span></div>
           <div class="course-outcome"><strong>Learning outcome:</strong> Write basic embedded programmes, configure peripherals, interface sensors and communicate with external devices.</div>
+          <div class="course-intake-actions">
+            <div class="course-video-slot" data-course-video="embedded-systems" hidden></div>
+            <a class="course-interest-link" data-interest-course="embedded-systems" href="#course-interest" aria-label="Register interest in Embedded Systems">Register interest <span aria-hidden="true">↗</span></a>
+          </div>
           <a class="course-comic-preview" href="comics/embedded-systems.html">
             <img src="comics/images/embedded-systems-1.webp" alt="" loading="lazy" decoding="async">
             <span class="course-comic-preview-copy">
@@ -100,6 +105,10 @@
           <span class="track-index">02 / ADVANCED FIRMWARE</span><h3>Advanced Embedded Systems</h3><p>Develop firmware across multiple microcontroller platforms and explore ARM architecture, communication protocols and real-time operating system concepts.</p>
           <div class="course-meta"><span>3 MONTHS</span><span>ARDUINO · STM32 · LPC2148</span></div>
           <div class="course-outcome"><strong>Learning outcome:</strong> Develop firmware across Arduino, STM32 and LPC2148, use common serial protocols and understand multitasking with FreeRTOS.</div>
+          <div class="course-intake-actions">
+            <div class="course-video-slot" data-course-video="advanced-embedded" hidden></div>
+            <a class="course-interest-link" data-interest-course="advanced-embedded" href="#course-interest" aria-label="Register interest in Advanced Embedded Systems">Register interest <span aria-hidden="true">↗</span></a>
+          </div>
           <a class="course-comic-preview" href="comics/advanced-embedded.html">
             <img src="comics/images/advanced-embedded-1.webp" alt="" loading="lazy" decoding="async">
             <span class="course-comic-preview-copy">
@@ -116,6 +125,10 @@
           <span class="track-index">03 / ELECTRONICS &amp; BOARD DESIGN</span><h3>PCB Design &amp; Development</h3><p>Move from electronic fundamentals to circuit simulation, schematic capture, PCB layout and manufacturing-file generation.</p>
           <div class="course-meta"><span>1 MONTH </span><span>PROTEUS · KICAD</span></div>
           <div class="course-outcome"><strong>Learning outcome:</strong> Create and simulate electronic schematics, design PCB layouts and generate files used in PCB manufacturing.</div>
+          <div class="course-intake-actions">
+            <div class="course-video-slot" data-course-video="pcb-design" hidden></div>
+            <a class="course-interest-link" data-interest-course="pcb-design" href="#course-interest" aria-label="Register interest in PCB Design &amp; Development">Register interest <span aria-hidden="true">↗</span></a>
+          </div>
           <a class="course-comic-preview" href="comics/pcb-design.html">
             <img src="comics/images/pcb-design-1.webp" alt="" loading="lazy" decoding="async">
             <span class="course-comic-preview-copy">
@@ -132,6 +145,10 @@
           <span class="track-index">04 / CONNECTED DEVICES</span><h3>IoT Development using ESP32</h3><p>Learn ESP32 firmware development with ESP-IDF, peripheral interfacing, FreeRTOS, web technologies, MQTT and cloud connectivity.</p>
           <div class="course-meta"><span>2 MONTHS</span><span>ESP32 & cloud platform</span></div>
           <div class="course-outcome"><strong>Learning outcome:</strong> Build ESP32-based connected applications with sensor data, wireless communication, web interfaces and cloud platforms.</div>
+          <div class="course-intake-actions">
+            <div class="course-video-slot" data-course-video="iot-esp32" hidden></div>
+            <a class="course-interest-link" data-interest-course="iot-esp32" href="#course-interest" aria-label="Register interest in IoT Development using ESP32">Register interest <span aria-hidden="true">↗</span></a>
+          </div>
           <a class="course-comic-preview" href="comics/iot-esp32.html">
             <img src="comics/images/iot-esp32-1.webp" alt="" loading="lazy" decoding="async">
             <span class="course-comic-preview-copy">
@@ -148,6 +165,10 @@
           <span class="track-index">05 / EDGE AI &amp; INTELLIGENT IOT</span><h3>AIoT – Artificial Intelligence of Things</h3><p>Explore Edge AI, TinyML, machine learning, computer vision and intelligent IoT applications using ESP32 and ESP32-CAM.</p>
           <div class="course-meta"><span>2 MONTHS </span><span>ESP32 · ESP32-CAM · ARDUINO IDE</span></div>
           <div class="course-outcome"><strong>Learning outcome:</strong> Understand the AIoT workflow, prepare sensor datasets, train and deploy lightweight models, explore computer vision and connect intelligent devices to cloud services. Specific model/hardware compatibility is validated during practical planning.</div>
+          <div class="course-intake-actions">
+            <div class="course-video-slot" data-course-video="aiot" hidden></div>
+            <a class="course-interest-link" data-interest-course="aiot" href="#course-interest" aria-label="Register interest in AIoT">Register interest <span aria-hidden="true">↗</span></a>
+          </div>
           <a class="course-comic-preview" href="comics/aiot.html">
             <img src="comics/images/aiot-1.webp" alt="" loading="lazy" decoding="async">
             <span class="course-comic-preview-copy">
@@ -193,6 +214,34 @@
     <section class="training-enquiry section-pad" id="training-enquiry">
       <div class="training-enquiry-inner"><div><div class="section-kicker"><span>07 / START A TRAINING CONVERSATION</span><span class="kicker-rule"></span></div><span class="training-label">STUDENT · COLLEGE · CORPORATE</span><h2>Choose what you want<br>to learn or <em>customize.</em></h2><p>Tell us which course or technology you are interested in, who the training is for, your preferred duration and whether you need the standard syllabus or a customized programme.</p></div><div class="training-enquiry-card"><span class="enquiry-symbol" aria-hidden="true">✳</span><h3>Plan your training programme.</h3><p>Share your preferred course, topics, participant level, schedule and practical requirements.</p><a class="training-button training-button-primary" href="contact.html#contact">Open Training Enquiry <span aria-hidden="true">↗</span></a><small>Review and send your enquiry using your chosen contact method.</small></div></div>
     </section>
+    <section class="course-interest-section section-pad" id="course-interest" aria-labelledby="course-interest-heading">
+      <div class="course-interest-panel">
+        <span class="training-label">COURSE PRE-REGISTRATION</span>
+        <h2 id="course-interest-heading" tabindex="-1">Register your interest</h2>
+        <p>Tell us which online course you’d like to join. This is an enquiry, not a confirmed seat. No payment is required.</p>
+        <p id="course-interest-fallback">Online registration is not available here right now. <a id="course-interest-whatsapp" href="https://wa.me/918524803018">Ask about a course on WhatsApp</a> or <a href="contact.html#contact">contact the training team</a>.</p>
+        <form id="course-interest-form" action="api/course-interest.php" method="post" hidden>
+          <label for="interest-course">Course</label>
+          <select name="course" id="interest-course" required>
+              <option value="">Choose a course</option>
+              <option value="embedded-systems">Embedded Systems</option>
+              <option value="advanced-embedded">Advanced Embedded Systems</option>
+              <option value="pcb-design">PCB Design &amp; Development</option>
+              <option value="iot-esp32">IoT Development using ESP32</option>
+              <option value="aiot">AIoT</option>
+          </select>
+          <label for="interest-name">Your name</label>
+          <input name="name" id="interest-name" type="text" maxlength="90" autocomplete="name" required>
+          <label for="interest-email">Email address</label>
+          <input name="email" id="interest-email" type="email" maxlength="254" autocomplete="email" required>
+          <div hidden aria-hidden="true"><label for="interest-website">Leave blank</label><input id="interest-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+          <p class="course-intake-note" id="interest-privacy">MOOLARIS uses your name, email and chosen course only to respond to this enquiry. Please don’t enter payment or identity details. To request deletion, email <a href="mailto:info@moolaris.com">info@moolaris.com</a>.</p>
+          <label class="course-intake-agree"><input name="consent" type="checkbox" value="yes" required> <span>I agree that MOOLARIS can email me about this enquiry.</span></label>
+          <button type="submit">Send course enquiry</button>
+        </form>
+        <p id="course-interest-status" role="status" aria-live="polite"></p>
+      </div>
+    </section>
   </main>
   <section class="closing"><span class="closing-mark">✳</span><p>Learn something. Build something. Move an idea forward.</p><a href="index.html">BACK TO HOME ↑</a></section>
   <footer><a class="brand" href="index.html" aria-label="Moolaris Technologies home">
@@ -209,5 +258,6 @@
 
 </a><span>SKILLS · ENGINEERING · INNOVATION</span><span>© <span id="year"></span> MOOLARIS</span></footer>
   <script src="script.js"></script>
+  <script src="course-intake.js" defer></script>
 </body>
 </html>
