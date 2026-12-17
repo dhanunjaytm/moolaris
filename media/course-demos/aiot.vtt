@@ -1,0 +1,9 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:04.380
+A clear clap is easy for
+this tiny model to recognize.
+
+00:00:08.350 --> 00:00:13.490
+When the sound is ambiguous, the model
+can say unsure instead of guessing.
