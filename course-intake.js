@@ -3,6 +3,18 @@
   // Add only supplied, captioned assets after review; never invent a demo.
   // Example: 'iot-esp32': { video: 'media/course-demos/iot-esp32.mp4', captions: 'media/course-demos/iot-esp32.vtt', captionsLanguage: 'en', captionsLabel: 'English' },
   const videos = Object.freeze({
+    'embedded-systems': {
+      video: "media/course-demos/embedded-systems.mp4",
+      captions: "media/course-demos/embedded-systems.vtt",
+      captionsLanguage: "en",
+      captionsLabel: "English subtitles",
+      captionsDefault: true,
+      trackKind: "subtitles",
+      orientation: "portrait",
+      preload: "metadata",
+      title: "Why did the Arduino count a press nobody made?",
+      description: "See how a floating input can cause a false press and how a pull-down keeps the input low when the button is released. Use this as a concept demo, not a wiring guide.",
+    },
     'iot-esp32': {
       video: 'media/course-demos/iot-esp32.mp4',
       captions: 'media/course-demos/iot-esp32.vtt',

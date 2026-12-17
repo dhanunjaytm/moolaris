@@ -1,0 +1,9 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:04.990
+Nobody pressed the button. So
+why did the Arduino see a press?
+
+00:00:08.350 --> 00:00:13.640
+The input was floating. A pull-down
+keeps it low until the button is pressed.
