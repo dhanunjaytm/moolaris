@@ -166,7 +166,29 @@
           <div class="course-meta"><span>2 MONTHS </span><span>ESP32 · ESP32-CAM · ARDUINO IDE</span></div>
           <div class="course-outcome"><strong>Learning outcome:</strong> Understand the AIoT workflow, prepare sensor datasets, train and deploy lightweight models, explore computer vision and connect intelligent devices to cloud services. Specific model/hardware compatibility is validated during practical planning.</div>
           <div class="course-intake-actions">
-            <div class="course-video-slot" data-course-video="aiot" hidden></div>
+            <div class="course-video-slot" id="aiot-course-video" data-static-course-video="aiot">
+              <div class="course-video-layout" data-orientation="portrait">
+                <video controls playsinline preload="metadata" aria-label="Clap or table tap? What if the model isn’t sure?">
+                  <source src="media/course-demos/aiot.mp4" type="video/mp4">
+                  <track kind="subtitles" src="media/course-demos/aiot.vtt" srclang="en" label="English subtitles" default>
+                  Your browser does not support this course preview.
+                </video>
+                <div class="course-video-copy">
+                  <strong class="course-video-title">Clap or table tap? What if the model isn’t sure?</strong>
+                  <p class="course-video-note">See how a sound classifier can recognize a clear clap, but return “unsure” for an ambiguous sound rather than guessing. AI-generated lab illustration, not recorded experiment footage.</p>
+                </div>
+              </div>
+            </div>
+            <script>
+              (() => {
+                const slot = document.getElementById("aiot-course-video");
+                const player = slot.querySelector("video");
+                const hide = () => { slot.hidden = true; };
+                player.addEventListener("error", hide, { once: true });
+                player.querySelector("source").addEventListener("error", hide, { once: true });
+                if (player.error) hide();
+              })();
+            </script>
             <a class="course-interest-link" data-interest-course="aiot" href="#course-interest" aria-label="Register interest in AIoT">Register interest <span aria-hidden="true">↗</span></a>
           </div>
           <a class="course-comic-preview" href="comics/aiot.html">
