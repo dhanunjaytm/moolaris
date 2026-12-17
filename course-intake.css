@@ -3,8 +3,12 @@
 .course-interest-link:hover,.course-interest-panel button:hover{background:#375943}
 .course-interest-link:focus-visible,.course-interest-panel :focus-visible{outline:2px solid #355d47;outline-offset:3px}
 .course-video-slot{min-width:0;background:#f5f3ed;padding:10px;border:1px solid #bac8b8;border-radius:6px}
-.course-video-slot video{display:block;width:100%;aspect-ratio:16/9;background:#293630;object-fit:contain}
-.course-card .course-video-note{margin:.4em 0 0;font-size:.87rem;color:#415144}
+.course-video-layout{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start}
+.course-video-layout video{display:block;width:100%;aspect-ratio:16/9;background:#293630;object-fit:contain;border-radius:4px}
+.course-video-layout[data-orientation=portrait] video{width:min(100%,180px,32vh);height:auto;aspect-ratio:9/16}
+.course-video-copy{flex:1 1 155px;min-width:0}
+.course-video-title{display:block;font-size:1rem;line-height:1.4;color:#293630}
+.course-card .course-video-note{margin:.4em 0 0;font-size:.87rem;line-height:1.5;color:#415144}
 .course-interest-section{background:#e7ebe3}
 .course-interest-panel{max-width:44rem;margin:auto}
 .course-interest-panel h2{font-size:clamp(1.9rem,5vw,2.65rem);line-height:1.15;margin:.35em 0}

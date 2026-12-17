@@ -2,32 +2,57 @@
   'use strict';
   // Add only supplied, captioned assets after review; never invent a demo.
   // Example: 'iot-esp32': { video: 'media/course-demos/iot-esp32.mp4', captions: 'media/course-demos/iot-esp32.vtt', captionsLanguage: 'en', captionsLabel: 'English' },
-  const videos = Object.freeze({});
+  const videos = Object.freeze({
+    'iot-esp32': {
+      video: 'media/course-demos/iot-esp32.mp4',
+      captions: 'media/course-demos/iot-esp32.vtt',
+      captionsLanguage: 'en',
+      captionsLabel: 'English subtitles',
+      captionsDefault: true,
+      trackKind: 'subtitles',
+      orientation: 'portrait',
+      preload: 'metadata',
+      title: 'Wi-Fi dropped. Did the sensor stop?',
+      description: 'Watch the dashboard stop getting updates while USB serial logs continue. The example shows how to tell a network problem from a sensor problem.',
+    },
+  });
   const assets = /^media\/course-demos\/[a-z0-9-]+\.(mp4|vtt)$/;
   document.querySelectorAll('[data-course-video]').forEach((slot) => {
     const record = Object.hasOwn(videos, slot.dataset.courseVideo) ? videos[slot.dataset.courseVideo] : null;
     if (!record || !assets.test(record.video) || !record.video.endsWith('.mp4') ||
         !assets.test(record.captions) || !record.captions.endsWith('.vtt')) return;
+    const layout = document.createElement('div');
+    layout.className = 'course-video-layout';
+    if (record.orientation === 'portrait') layout.dataset.orientation = 'portrait';
     const video = document.createElement('video');
     video.controls = true;
     video.playsInline = true;
-    video.preload = 'none';
+    video.preload = record.preload === 'metadata' ? 'metadata' : 'none';
     const title = slot.closest('article').querySelector('h3').textContent;
-    video.setAttribute('aria-label', title + ' learning preview');
+    video.setAttribute('aria-label', record.title || title + ' learning preview');
     const source = document.createElement('source');
     source.src = record.video;
     source.type = 'video/mp4';
     const captions = document.createElement('track');
-    captions.kind = 'captions';
+    captions.kind = record.trackKind || 'captions';
+    captions.default = record.captionsDefault === true;
     captions.src = record.captions;
     captions.srclang = record.captionsLanguage || 'en';
     captions.label = record.captionsLabel || 'English';
+    const copy = document.createElement('div');
+    copy.className = 'course-video-copy';
+    const heading = document.createElement('strong');
+    heading.className = 'course-video-title';
+    heading.textContent = record.title || title + ' learning preview';
     const note = document.createElement('p');
     note.className = 'course-video-note';
-    note.textContent = 'AI-generated learning preview. This is an illustration, not footage of a MOOLARIS lab or a recorded experiment.';
+    note.textContent = (record.description ? record.description + ' ' : '') +
+      'AI-generated lab illustration, not recorded experiment footage.';
     source.addEventListener('error', () => { slot.hidden = true; });
     video.append(source, captions);
-    slot.append(video, note);
+    copy.append(heading, note);
+    layout.append(video, copy);
+    slot.append(layout);
     slot.hidden = false;
   });
   const form = document.getElementById('course-interest-form');
