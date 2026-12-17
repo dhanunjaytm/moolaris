@@ -27,6 +27,18 @@
       title: 'Wi-Fi dropped. Did the sensor stop?',
       description: 'Watch the dashboard stop getting updates while USB serial logs continue. The example shows how to tell a network problem from a sensor problem.',
     },
+    'advanced-embedded': {
+      video: "media/course-demos/advanced-embedded.mp4",
+      captions: "media/course-demos/advanced-embedded.vtt",
+      captionsLanguage: "en",
+      captionsLabel: "English subtitles",
+      captionsDefault: true,
+      trackKind: "subtitles",
+      orientation: "portrait",
+      preload: "metadata",
+      title: "Why did the STM32 miss a quick tap?",
+      description: "Compare a blocking delay with non-blocking timing: the firmware can keep checking the button while the LED blinks.",
+    },
   });
   const assets = /^media\/course-demos\/[a-z0-9-]+\.(mp4|vtt)$/;
   document.querySelectorAll('[data-course-video]').forEach((slot) => {
