@@ -1,0 +1,9 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:05.090
+The connector fits. But that does
+not mean the pin mapping is correct.
+
+00:00:08.350 --> 00:00:13.200
+Match pin one on the datasheet
+to pad one in the PCB footprint.

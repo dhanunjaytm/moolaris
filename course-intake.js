@@ -41,8 +41,24 @@
     },
   });
   const assets = /^media\/course-demos\/[a-z0-9-]+\.(mp4|vtt)$/;
+  const additionalVideos = Object.freeze({
+    "pcb-design": {
+      video: "media/course-demos/pcb-design.mp4",
+      captions: "media/course-demos/pcb-design.vtt",
+      captionsLanguage: "en",
+      captionsLabel: "English subtitles",
+      captionsDefault: true,
+      trackKind: "subtitles",
+      orientation: "portrait",
+      preload: "metadata",
+      title: "The connector fits. Is pin 1 right?",
+      description: "Physical fit does not prove the pin mapping. Compare the connector datasheet’s pin 1 with pad 1 in the PCB footprint before fabrication. The illustrated pin labels are not a wiring reference.",
+    },
+  });
   document.querySelectorAll('[data-course-video]').forEach((slot) => {
-    const record = Object.hasOwn(videos, slot.dataset.courseVideo) ? videos[slot.dataset.courseVideo] : null;
+    const courseId = slot.dataset.courseVideo;
+    const record = Object.hasOwn(videos, courseId) ? videos[courseId] :
+      Object.hasOwn(additionalVideos, courseId) ? additionalVideos[courseId] : null;
     if (!record || !assets.test(record.video) || !record.video.endsWith('.mp4') ||
         !assets.test(record.captions) || !record.captions.endsWith('.vtt')) return;
     const layout = document.createElement('div');
