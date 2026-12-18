@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>Student Portal Demo | MOOLARIS Technologies</title><link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+:root{color-scheme:light;--ink:#153228;--muted:#4b645a;--paper:#f3f7f0;--line:#d4e1d5;--green:#205c44;--white:#fff}*{box-sizing:border-box}body{margin:0;background:var(--paper);font:1rem/1.55 system-ui,sans-serif;color:var(--ink)}a{color:var(--green)}[hidden]{display:none!important}header{background:#15382c;color:#fff}.bar,main{max-width:1040px;margin:auto;padding:1.1rem clamp(1rem,4vw,2rem)}.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}.brand{display:flex;gap:.8rem;align-items:center}.brand img{width:42px;height:42px}.bar a{color:white}.bar strong{display:block;letter-spacing:.09em}.bar small{color:#d1e6d7}.notice,.card,.profile{border:1px solid var(--line);border-radius:16px;padding:1rem 1.25rem;margin:1rem 0;background:var(--white)}.notice{background:#fff4d9;border-color:#e8d39d}.login{max-width:630px;margin:2rem auto}.eyebrow{font-size:.8rem;letter-spacing:.13em;color:var(--green);font-weight:800;text-transform:uppercase}h1,h2,h3,p{margin:.4rem 0 .8rem}h1{font-size:clamp(1.8rem,5vw,2.8rem);line-height:1.1}h2{font-size:1.32rem}p,li{max-width:70ch}button,.button{background:var(--green);color:white;min-height:44px;border:1px solid var(--green);border-radius:8px;padding:.6rem .95rem;font:inherit;font-weight:700;cursor:pointer}.secondary{background:#fff;color:var(--green)}button:disabled{opacity:.62;cursor:default}:focus-visible{outline:3px solid #327fba;outline-offset:3px}.actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.9rem}.profile{display:flex;gap:1rem;align-items:center;background:#e9f2e5}.avatar{display:grid;place-items:center;flex:0 0 auto;width:60px;height:60px;border-radius:50%;background:#205c44;color:white;font-weight:800}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem}.grid>div{background:#eff5ec;padding:.7rem .85rem;border-radius:10px}.grid strong{display:block;font-size:1.45rem}progress{accent-color:var(--green);width:100%;height:1rem}ul{padding-left:1.2rem}.visit-list{padding:0;list-style:none}.visit-list li{display:flex;align-items:center;gap:.8rem;margin:.6rem 0;padding:.55rem 0;border-top:1px solid var(--line)}.visit-card{width:54px;height:40px;border-radius:8px;background:#2b6049;color:#fff;display:grid;place-items:center;font-size:.7rem;font-weight:800;flex-shrink:0}.muted{color:var(--muted)}.screenreader{position:absolute;height:1px;width:1px;overflow:hidden;clip-path:inset(50%)}.mark{font-weight:800;color:var(--green)}footer{padding:1rem;text-align:center;color:var(--muted)}@media(max-width:500px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid>div:last-child{grid-column:span 2}.actions button{width:100%}}
+</style></head><body>
+<header><div class="bar"><div class="brand"><img src="favicon.svg" alt=""><div><strong>MOOLARIS TECHNOLOGIES</strong><small>Training · Student Portal</small></div></div><a href="index.html">Back to MOOLARIS</a></div></header>
+<main><div class="notice"><strong>Public test preview.</strong> Everything displayed is fictional. Do not enter real passwords, upload student files, or use the sample certificate as a credential.</div>
+<section class="card login" id="entry" aria-labelledby="start-title"><p class="eyebrow">GitHub Pages preview</p><h1 id="start-title" tabindex="-1">Student Portal Demo</h1>
+<p>Open a sample student view to test the flow from sign-in to progress and certificates. This page does not authenticate or store student accounts.</p><div class="actions"><button id="demo-progress" type="button">Demo sign-in: In progress</button><button class="secondary" id="demo-ready" type="button">Demo sign-in: Completed</button></div></section>
+<section id="portal" hidden aria-labelledby="student-name">
+<div class="profile"><div class="avatar" id="initials" aria-hidden="true"></div><div><p class="eyebrow">Sample student</p><h1 id="student-name" tabindex="-1"></h1><p class="muted" id="student-id"></p></div></div>
+<div class="actions"><button id="sign-out" class="secondary" type="button">Exit demo</button></div>
+<div class="card"><h2>Class progress and attendance</h2><p id="course"></p><div class="grid"><div><span>Classes completed</span><strong id="completed"></strong></div><div><span>Classes remaining</span><strong id="remaining"></strong></div><div><span>Attendance</span><strong id="attendance"></strong></div></div>
+<label for="progress-meter"><span id="done-label"></span> completed</label><progress id="progress-meter" max="100" value="0"></progress><p class="muted" id="attendance-note"></p></div>
+<div class="card"><h2>Recent visits and class check-ins</h2><p class="muted">The thumbnails are illustrations, not real student photos or proof of attendance.</p><ul class="visit-list" id="visits"></ul></div>
+<div class="card"><h2>Project and marks</h2><p id="project"></p><p id="marks"></p><div class="actions"><button type="button" id="project-demo" class="secondary">Simulate project upload</button></div><p class="muted">The demo uses a sample submission. No file is uploaded.</p></div>
+<div class="card"><h2>Course completion certificate</h2><p id="certificate"></p><div class="actions"><button type="button" id="request">Request test certificate</button><button type="button" id="download" class="secondary" hidden>Download sample PDF</button></div>
+<p class="muted">In the live portal, complete the classes and submit your project for assessment before requesting a certificate. MOOLARIS reviews the request and emails the outcome. Only an approved, issued certificate should be available to download. This demo does not email anyone.</p></div>
+<p id="status" role="status" aria-live="polite"></p></section></main>
+<footer>MOOLARIS Technologies · Sample data only · No messages or records are saved</footer>
+<script>
+const el=id=>document.getElementById(id);
+const sample={
+ progress:{name:"Demo Student A",initials:"DA",id:"DEMO-001",className:"Embedded Systems",total:12,complete:8,present:7,held:8,mark:null,project:"Button-controlled LED",visits:[["GPIO","Lesson 8 · PWM lab","17 Dec · Attended"],["ADC","Lesson 7 · Reading sensors","16 Dec · Attended"],["UART","Lesson 6 · Serial communication","15 Dec · Missed"]]},
+ ready:{name:"Demo Student B",initials:"DB",id:"DEMO-002",className:"IoT with ESP32",total:12,complete:12,present:11,held:12,mark:88,project:"ESP32 sensor-to-dashboard demo",visits:[["IOT","Lesson 12 · Final project review","17 Dec · Attended"],["MQTT","Lesson 11 · MQTT telemetry","16 Dec · Attended"],["WIFI","Lesson 10 · Wi-Fi recovery","15 Dec · Attended"]]}
+};
+let current=null,submitted=false,requested=false;
+const put=(id,value)=>{el(id).textContent=value;};
+function eligible(){return current&&current.complete===current.total&&current.mark!==null;}
+function render(){
+ const s=current,percent=Math.round(100*s.complete/s.total);
+ put("student-name",s.name);put("initials",s.initials);put("student-id",s.id);
+ put("course",s.className);put("completed",s.complete+" / "+s.total);put("remaining",s.total-s.complete);
+ put("attendance",Math.round(100*s.present/s.held)+"%");put("attendance-note",s.present+" present out of "+s.held+" classes held.");
+ put("done-label",percent+"%");el("progress-meter").value=percent;
+ el("visits").replaceChildren(...s.visits.map(([label,name,when])=>{
+  const li=document.createElement("li"),icon=document.createElement("span"),body=document.createElement("div"),title=document.createElement("strong"),date=document.createElement("div");
+  icon.className="visit-card";icon.textContent=label;icon.setAttribute("aria-hidden","true");title.textContent=name;date.className="muted";date.textContent=when;body.append(title,date);li.append(icon,body);return li;
+ }));
+ put("project",s.project+" · "+(s.mark!==null?"Graded":submitted?"Submitted in this demo":"Not submitted"));
+ put("marks",s.mark!==null?"Project mark: "+s.mark+" / 100":"Project mark: Pending assessment");
+ el("project-demo").disabled=s.mark!==null||submitted;
+ el("request").disabled=!eligible()||requested;
+ el("download").hidden=!eligible()||!requested;
+ put("certificate",requested?"Demo request recorded. For this test only, a sample certificate is available below.":eligible()?"All classes and the graded project are complete. Try a certificate request.":"Finish the remaining classes and have your project graded before requesting a certificate.");
+}
+function openDemo(key){current=sample[key];submitted=false;requested=false;put("status","");el("entry").hidden=true;el("portal").hidden=false;render();el("student-name").focus();}
+function exitDemo(){current=null;submitted=false;requested=false;el("portal").hidden=true;el("entry").hidden=false;el("start-title").focus();}
+function pdf(){
+ const line="BT /F1 24 Tf 55 720 Td (MOOLARIS Technologies) Tj 0 -40 Td (SAMPLE - NOT A VALID CERTIFICATE) Tj /F1 15 Tf 0 -40 Td (Demo Student B - IoT with ESP32) Tj 0 -35 Td (Fictional record. This PDF is for testing only.) Tj ET\n";
+ const parts=["<< /Type /Catalog /Pages 2 0 R >>","<< /Type /Pages /Kids [3 0 R] /Count 1 >>","<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>","<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>","<< /Length "+line.length+" >>\nstream\n"+line+"endstream"];
+ let file="%PDF-1.4\n", offsets=[0];parts.forEach((p,i)=>{offsets.push(file.length);file+=(i+1)+" 0 obj\n"+p+"\nendobj\n";});const x=file.length;
+ file+="xref\n0 6\n0000000000 65535 f \n"+offsets.slice(1).map(o=>String(o).padStart(10,"0")+" 00000 n \n").join("")+"trailer\n<< /Size 6 /Root 1 0 R >>\nstartxref\n"+x+"\n%%EOF\n";
+ return file;
+}
+el("demo-progress").onclick=()=>openDemo("progress");el("demo-ready").onclick=()=>openDemo("ready");el("sign-out").onclick=exitDemo;
+el("project-demo").onclick=()=>{if(!current||current.mark!==null||submitted)return;submitted=true;render();put("status","Sample project marked submitted. No file was uploaded.");};
+el("request").onclick=()=>{if(!eligible()||requested)return;requested=true;render();put("status","Test request recorded. No email was sent.");el("download").focus();};
+el("download").onclick=()=>{if(!eligible()||!requested)return;const obj=URL.createObjectURL(new Blob([pdf()],{type:"application/pdf"}));const a=document.createElement("a");a.href=obj;a.download="MOOLARIS-sample-certificate-not-valid.pdf";document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(obj),30000);};
+</script></body></html>
